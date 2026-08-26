@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My GitHub Clicker Game</title>
+    <style>
+        body { text-align: center; font-family: Arial, sans-serif; background: #222; color: #fff; margin-top: 100px; }
+        button { padding: 15px 30px; font-size: 20px; cursor: pointer; background: #238636; color: white; border: none; border-radius: 5px; }
+        button:hover { background: #2ea043; }
+    </style>
+</head>
+<body>
+    <h1>Click the Button!</h1>
+    <p>Score: <span id="score">0</span></p>
+    <button onclick="clickButton()">Click Me</button>
+
+    <script>
+        let score = 0;
+        function clickButton() {
+            score++;
+            document.getElementById('score').innerText = score;
+        }
+    </script>
+</body>
+</html>
